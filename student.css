@@ -1,0 +1,24 @@
+/* * This file contains the custom CSS rules extracted from the <style> block 
+ * in the Student Course Feedback Form (index.html).
+ * * Note: The majority of the application's styling (layout, colors, spacing, 
+ * responsiveness) is handled by Tailwind CSS utility classes included via 
+ * the CDN link in index.html.
+ */
+
+/* Custom styles for accessibility and visual appeal */
+.rating-input:checked + label svg {
+    fill: #FFD700; /* Gold color for checked star */
+    stroke: #FFD700;
+}
+
+/* Hide default file input button but keep the label clickable for custom styling */
+.file-upload-label input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
